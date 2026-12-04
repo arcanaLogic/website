@@ -1,0 +1,157 @@
+{
+  "title": "ArcanaLogic | App de tarot y horóscopos para Android",
+  "description": "Explora el tarot con tiradas de tres cartas, lecturas personalizadas, tarot Sí o No y horóscopos. Empieza gratis con ArcanaLogic en Android.",
+  "slogan": "Tus cartas, tu perspectiva.",
+  "heading": "Tarot y horóscopos para descubrir nuevas perspectivas",
+  "intro": "Explora el simbolismo de las cartas, descubre interpretaciones personalizadas y consulta tus horóscopos con ArcanaLogic.",
+  "free": "Empieza gratis con Basic",
+  "download": "Descargar en Google Play",
+  "skip": "Saltar al contenido",
+  "language": "Idioma",
+  "navigation": "Navegación principal",
+  "nav": [
+    "Funciones",
+    "Cómo funciona",
+    "Planes",
+    "Preguntas frecuentes"
+  ],
+  "featureTitle": "Una app para explorar el tarot a tu ritmo",
+  "featureIntro": "De una consulta rápida a una lectura más pausada, elige cómo quieres explorar lo que te ronda por la cabeza.",
+  "features": [
+    [
+      "Tiradas de tarot",
+      "Elige tres cartas y descubre una interpretación personalizada para explorar el amor, el trabajo o lo que te preocupe hoy."
+    ],
+    [
+      "Tarot Sí o No",
+      "Formula una pregunta cotidiana y encuentra un punto de partida para reflexionar."
+    ],
+    [
+      "Horóscopos",
+      "Consulta el horóscopo semanal o descubre el de cada día con VIP."
+    ],
+    [
+      "Experiencia personalizada",
+      "Ajusta tu perfil y tus preferencias de interpretación."
+    ],
+    [
+      "Historial de lecturas",
+      "Vuelve a tus lecturas anteriores con Premium o VIP."
+    ],
+    [
+      "Las 78 cartas del tarot",
+      "Descubre el significado y el simbolismo de una baraja inspirada en la tradición Rider-Waite-Smith."
+    ]
+  ],
+  "howTitle": "Tu tirada, en tres pasos",
+  "steps": [
+    [
+      "Elige tu consulta",
+      "Piensa en lo que quieres explorar y empieza una tirada."
+    ],
+    [
+      "Selecciona tus cartas",
+      "Escoge tres cartas de la baraja."
+    ],
+    [
+      "Descubre tu interpretación",
+      "Lee cómo se relacionan las cartas con tu consulta y tus preferencias."
+    ]
+  ],
+  "captions": "Capturas reales de ArcanaLogic en inglés",
+  "screenshotAlts": [
+    "Menú de ArcanaLogic",
+    "Pantalla de inicio de la tirada",
+    "Pantalla para elegir tres cartas del tarot"
+  ],
+  "benefitTitle": "Un momento para mirar las cosas de otra manera",
+  "benefit": "Dedica un momento a la reflexión estés donde estés. Explora el simbolismo de las cartas a tu ritmo, vuelve a tus horóscopos con regularidad y haz que cada lectura se adapte a tus preferencias.",
+  "planTitle": "Encuentra tu plan",
+  "prices": [
+    "Gratis",
+    "Suscripción"
+  ],
+  "plans": [
+    [
+      "Lecturas mensuales de tarot",
+      "Consultas de tarot Sí o No",
+      "Horóscopos semanales",
+      "Lecturas adicionales con anuncios recompensados"
+    ],
+    [
+      "Lecturas de tarot más frecuentes",
+      "Consultas adicionales de Sí o No",
+      "Historial de lecturas",
+      "Sin banners publicitarios"
+    ],
+    [
+      "Mayor frecuencia de lecturas de tarot",
+      "Consultas diarias de Sí o No",
+      "Horóscopos diarios",
+      "Historial de lecturas",
+      "Sin banners publicitarios"
+    ]
+  ],
+  "planNote": "Consulta en la aplicación los precios, los límites de uso y las condiciones de cada plan.",
+  "faq": [
+    [
+      "¿Qué es ArcanaLogic?",
+      "Una app Android de tarot y horóscopos para el entretenimiento y la reflexión personal."
+    ],
+    [
+      "¿Cómo funciona una tirada de tarot?",
+      "Elige tu consulta, selecciona tres cartas y lee cómo se interpreta su simbolismo en relación con tu pregunta."
+    ],
+    [
+      "¿ArcanaLogic es gratis?",
+      "Puedes empezar con Basic gratis. Premium y VIP son suscripciones con distintas prestaciones."
+    ],
+    [
+      "¿Qué es el tarot Sí o No?",
+      "Una consulta rápida para explorar una pregunta que pueda plantearse en términos de sí o no."
+    ],
+    [
+      "¿Puedo consultar mi horóscopo diario?",
+      "Sí, con VIP. Basic incluye horóscopos semanales."
+    ],
+    [
+      "¿Necesito crear una cuenta?",
+      "Puedes empezar sin una cuenta tradicional con correo y contraseña. La app también ofrece opciones de vinculación de cuenta."
+    ],
+    [
+      "¿Qué diferencias hay entre Basic, Premium y VIP?",
+      "Cambian la frecuencia de las lecturas y las consultas, el acceso al historial y la experiencia con banners. VIP da acceso al horóscopo diario."
+    ],
+    [
+      "¿En qué idiomas está disponible ArcanaLogic?",
+      "Español, inglés, francés, portugués, italiano y alemán."
+    ],
+    [
+      "¿Cómo puedo descargar ArcanaLogic?",
+      "Abre la ficha oficial de ArcanaLogic en Google Play desde tu dispositivo Android y sigue las instrucciones de instalación."
+    ]
+  ],
+  "ctaTitle": "Explora las cartas. Descubre nuevas perspectivas.",
+  "ctaText": "Comienza gratis con ArcanaLogic en Android.",
+  "disclaimer": "ArcanaLogic está pensada para el entretenimiento y la reflexión personal. Las lecturas y los horóscopos no garantizan predicciones ni sustituyen el asesoramiento profesional.",
+  "legal": [
+    "Términos de uso",
+    "Privacidad",
+    "Contacto"
+  ],
+  "consent": {
+    "title": "Cookies y privacidad",
+    "intro": "Usamos almacenamiento necesario para recordar tu elección. Si lo autorizas, Google Analytics nos ayuda a medir visitas y clics hacia Google Play.",
+    "policy": "Política de cookies",
+    "accept": "Aceptar todas",
+    "reject": "Rechazar todas",
+    "configure": "Preferencias de cookies",
+    "necessary": "Cookies necesarias",
+    "necessaryText": "Recuerdan tu elección de privacidad durante 180 días.",
+    "analytics": "Cookies analíticas",
+    "analyticsText": "Google Analytics 4 mide el uso del sitio y los clics hacia Google Play.",
+    "save": "Guardar preferencias",
+    "close": "Cerrar",
+    "manage": "Configurar preferencias"
+  }
+}

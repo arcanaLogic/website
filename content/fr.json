@@ -1,0 +1,157 @@
+{
+  "title": "ArcanaLogic | Application de tarot et d’horoscopes sur Android",
+  "description": "Explorez le tarot à trois cartes, les lectures personnalisées, le tarot Oui ou Non et les horoscopes. Commencez gratuitement sur Android.",
+  "slogan": "Vos cartes, votre point de vue.",
+  "heading": "Tarot et horoscopes pour porter un regard nouveau",
+  "intro": "Explorez les symboles des cartes, découvrez des interprétations personnalisées et consultez vos horoscopes avec ArcanaLogic.",
+  "free": "Commencez gratuitement avec Basic",
+  "download": "Télécharger sur Google Play",
+  "skip": "Aller au contenu",
+  "language": "Langue",
+  "navigation": "Navigation principale",
+  "nav": [
+    "Fonctionnalités",
+    "Comment ça marche",
+    "Offres",
+    "Questions fréquentes"
+  ],
+  "featureTitle": "Explorez le tarot à votre rythme",
+  "featureIntro": "D’une question rapide à un tirage sur lequel vous prenez le temps de réfléchir, choisissez comment explorer ce qui vous préoccupe.",
+  "features": [
+    [
+      "Tirages de tarot",
+      "Choisissez trois cartes et découvrez une interprétation personnalisée sur l’amour, le travail ou un sujet qui vous tient à cœur."
+    ],
+    [
+      "Tarot Oui ou Non",
+      "Posez une question du quotidien pour amorcer une réflexion."
+    ],
+    [
+      "Horoscopes",
+      "Consultez votre horoscope de la semaine ou découvrez votre horoscope quotidien avec VIP."
+    ],
+    [
+      "Expérience personnalisée",
+      "Configurez votre profil et vos préférences d’interprétation."
+    ],
+    [
+      "Historique des tirages",
+      "Retrouvez vos tirages précédents avec Premium ou VIP."
+    ],
+    [
+      "Les 78 cartes du tarot",
+      "Découvrez le sens et les symboles d’un jeu inspiré de la tradition Rider–Waite–Smith."
+    ]
+  ],
+  "howTitle": "Votre tirage en trois étapes",
+  "steps": [
+    [
+      "Choisissez votre question",
+      "Pensez au sujet que vous souhaitez explorer et lancez un tirage."
+    ],
+    [
+      "Sélectionnez vos cartes",
+      "Choisissez trois cartes dans le jeu."
+    ],
+    [
+      "Découvrez votre interprétation",
+      "Découvrez comment les cartes se rapportent à votre question et à vos préférences."
+    ]
+  ],
+  "captions": "Captures réelles d’ArcanaLogic, en anglais",
+  "screenshotAlts": [
+    "Menu principal d’ArcanaLogic",
+    "Écran de démarrage d’un tirage",
+    "Écran de sélection des trois cartes"
+  ],
+  "benefitTitle": "Prenez un moment pour voir les choses autrement",
+  "benefit": "Accordez-vous un temps de réflexion, où que vous soyez. Explorez les symboles des cartes à votre rythme, retrouvez régulièrement vos horoscopes et adaptez vos lectures à vos préférences.",
+  "planTitle": "Trouvez l’offre qui vous convient",
+  "prices": [
+    "Gratuit",
+    "Abonnement"
+  ],
+  "plans": [
+    [
+      "Tirages mensuels",
+      "Consultations de tarot Oui ou Non",
+      "Horoscopes hebdomadaires",
+      "Tirages supplémentaires avec des publicités récompensées"
+    ],
+    [
+      "Tirages plus fréquents",
+      "Consultations Oui ou Non supplémentaires",
+      "Historique des tirages",
+      "Sans bannières publicitaires"
+    ],
+    [
+      "Fréquence de tirage supérieure",
+      "Consultations Oui ou Non quotidiennes",
+      "Horoscopes quotidiens",
+      "Historique des tirages",
+      "Sans bannières publicitaires"
+    ]
+  ],
+  "planNote": "Retrouvez les prix, les limites d’utilisation et les conditions de chaque offre dans l’application.",
+  "faq": [
+    [
+      "Qu’est-ce qu’ArcanaLogic ?",
+      "Une application Android de tarot et d’horoscopes pour le divertissement et la réflexion personnelle."
+    ],
+    [
+      "Comment fonctionne un tirage de tarot ?",
+      "Posez une question, choisissez trois cartes et découvrez comment leurs symboles se rapportent à votre question."
+    ],
+    [
+      "ArcanaLogic est-elle gratuite ?",
+      "Vous pouvez commencer gratuitement avec Basic. Premium et VIP sont des abonnements aux fonctionnalités différentes."
+    ],
+    [
+      "Qu’est-ce que le tarot Oui ou Non ?",
+      "Un tirage rapide pour explorer une question à laquelle on peut répondre par oui ou par non."
+    ],
+    [
+      "Puis-je consulter mon horoscope quotidien ?",
+      "Oui, avec VIP. Basic inclut des horoscopes hebdomadaires."
+    ],
+    [
+      "Dois-je créer un compte ?",
+      "Vous pouvez commencer sans compte classique avec adresse e-mail et mot de passe. L’application propose aussi des options de liaison de compte."
+    ],
+    [
+      "Quelles sont les différences entre Basic, Premium et VIP ?",
+      "La fréquence des tirages et des consultations, l’accès à l’historique et l’affichage des bannières varient selon l’offre. VIP inclut les horoscopes quotidiens."
+    ],
+    [
+      "Dans quelles langues ArcanaLogic est-elle disponible ?",
+      "En espagnol, anglais, français, portugais, italien et allemand."
+    ],
+    [
+      "Comment télécharger ArcanaLogic ?",
+      "Ouvrez la fiche officielle sur Google Play depuis votre appareil Android et suivez les instructions d’installation."
+    ]
+  ],
+  "ctaTitle": "Explorez les cartes. Changez de perspective.",
+  "ctaText": "Commencez gratuitement avec ArcanaLogic sur Android.",
+  "disclaimer": "ArcanaLogic est conçue pour le divertissement et la réflexion personnelle. Les tirages et les horoscopes ne garantissent aucune prédiction et ne remplacent pas un avis professionnel.",
+  "legal": [
+    "Conditions d’utilisation",
+    "Confidentialité",
+    "Contact"
+  ],
+  "consent": {
+    "title": "Cookies et confidentialité",
+    "intro": "Un stockage nécessaire mémorise votre choix. Avec votre accord, Google Analytics nous aide à mesurer les visites et les clics vers Google Play.",
+    "policy": "Politique de cookies",
+    "accept": "Tout accepter",
+    "reject": "Tout refuser",
+    "configure": "Préférences de cookies",
+    "necessary": "Cookies nécessaires",
+    "necessaryText": "Mémorisent votre choix pendant 180 jours.",
+    "analytics": "Cookies de mesure d’audience",
+    "analyticsText": "Google Analytics 4 mesure les visites et les clics vers Google Play.",
+    "save": "Enregistrer les préférences",
+    "close": "Fermer",
+    "manage": "Configurer mes préférences"
+  }
+}

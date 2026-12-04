@@ -1,0 +1,157 @@
+{
+  "title": "ArcanaLogic | Tarot and Horoscope App for Android",
+  "description": "Explore three-card spreads, personalized tarot readings, Yes or No tarot, and horoscopes. Get started for free with ArcanaLogic on Android.",
+  "slogan": "Your cards, your perspective.",
+  "heading": "Tarot and horoscopes for a fresh perspective",
+  "intro": "Explore the symbolism of the cards, discover personalized readings, and check your horoscopes with ArcanaLogic.",
+  "free": "Start free with Basic",
+  "download": "Get it on Google Play",
+  "skip": "Skip to content",
+  "language": "Language",
+  "navigation": "Main navigation",
+  "nav": [
+    "Features",
+    "How it works",
+    "Plans",
+    "FAQ"
+  ],
+  "featureTitle": "Explore tarot at your own pace",
+  "featureIntro": "From a quick question to a reading you can take your time with, choose how to explore what’s on your mind.",
+  "features": [
+    [
+      "Tarot spreads",
+      "Draw three cards and get a personalized reading to reflect on love, work, or whatever’s on your mind today."
+    ],
+    [
+      "Yes or No tarot",
+      "Ask an everyday question and find a starting point for reflection."
+    ],
+    [
+      "Horoscopes",
+      "Check your weekly horoscope or explore your daily horoscope with VIP."
+    ],
+    [
+      "Personalized experience",
+      "Set up your profile and choose how you’d like your readings interpreted."
+    ],
+    [
+      "Reading history",
+      "Revisit past readings with Premium or VIP."
+    ],
+    [
+      "All 78 tarot cards",
+      "Explore the meanings and symbolism behind a deck inspired by the Rider–Waite–Smith tradition."
+    ]
+  ],
+  "howTitle": "Your reading in three steps",
+  "steps": [
+    [
+      "Choose your question",
+      "Think about what you’d like to explore and start a reading."
+    ],
+    [
+      "Select your cards",
+      "Pick three cards from the deck."
+    ],
+    [
+      "Discover your interpretation",
+      "See how the cards relate to your question and reading preferences."
+    ]
+  ],
+  "captions": "Actual ArcanaLogic screenshots in English",
+  "screenshotAlts": [
+    "ArcanaLogic main menu",
+    "Opening screen for a tarot reading",
+    "Screen for choosing three tarot cards"
+  ],
+  "benefitTitle": "Take a moment to see things differently",
+  "benefit": "Make time for reflection wherever you are. Explore the cards at your own pace, check in with your horoscopes, and tailor your readings to your preferences.",
+  "planTitle": "Find your plan",
+  "prices": [
+    "Free",
+    "Subscription"
+  ],
+  "plans": [
+    [
+      "Monthly tarot readings",
+      "Yes or No tarot questions",
+      "Weekly horoscopes",
+      "Extra readings with rewarded ads"
+    ],
+    [
+      "More frequent tarot readings",
+      "Additional Yes or No questions",
+      "Reading history",
+      "No banner ads"
+    ],
+    [
+      "Higher frequency of tarot readings",
+      "Daily Yes or No questions",
+      "Daily horoscopes",
+      "Reading history",
+      "No banner ads"
+    ]
+  ],
+  "planNote": "See the app for current prices, usage limits, and terms for each plan.",
+  "faq": [
+    [
+      "What is ArcanaLogic?",
+      "An Android tarot and horoscope app for entertainment and personal reflection."
+    ],
+    [
+      "How does a tarot reading work?",
+      "Choose a question, pick three cards, and see how their symbolism relates to what you asked."
+    ],
+    [
+      "Is ArcanaLogic free?",
+      "You can start for free with Basic. Premium and VIP are subscriptions with different features."
+    ],
+    [
+      "What is Yes or No tarot?",
+      "A quick reading for a question you can ask in yes-or-no terms."
+    ],
+    [
+      "Can I check my daily horoscope?",
+      "Yes, with VIP. Basic includes weekly horoscopes."
+    ],
+    [
+      "Do I need to create an account?",
+      "You can get started without a traditional email-and-password account. The app also offers account linking options."
+    ],
+    [
+      "How do Basic, Premium, and VIP differ?",
+      "The plans vary in reading and question frequency, reading history, and banner ads. VIP includes daily horoscopes."
+    ],
+    [
+      "What languages does ArcanaLogic support?",
+      "Spanish, English, French, Portuguese, Italian, and German."
+    ],
+    [
+      "How do I download ArcanaLogic?",
+      "Open the official ArcanaLogic listing on Google Play from your Android device and follow the installation instructions."
+    ]
+  ],
+  "ctaTitle": "Explore the cards. Find a fresh perspective.",
+  "ctaText": "Get started for free with ArcanaLogic on Android.",
+  "disclaimer": "ArcanaLogic is for entertainment and personal reflection. Readings and horoscopes offer no guaranteed predictions and do not replace professional advice.",
+  "legal": [
+    "Terms of use",
+    "Privacy",
+    "Contact"
+  ],
+  "consent": {
+    "title": "Cookies and privacy",
+    "intro": "We use essential storage to remember your choice. If you agree, Google Analytics helps us measure visits and clicks to Google Play.",
+    "policy": "Cookie policy",
+    "accept": "Accept all",
+    "reject": "Reject all",
+    "configure": "Cookie preferences",
+    "necessary": "Essential cookies",
+    "necessaryText": "Remember your privacy choice for 180 days.",
+    "analytics": "Analytics cookies",
+    "analyticsText": "Google Analytics 4 measures visits and clicks to Google Play.",
+    "save": "Save preferences",
+    "close": "Close",
+    "manage": "Manage preferences"
+  }
+}
