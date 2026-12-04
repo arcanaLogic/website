@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arcanalogic.app/sitemap.xml
