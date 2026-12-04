@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('./cormorant-garamond-600-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
 :root {
   color-scheme: dark;
   --night: #090f20;
@@ -21,6 +29,7 @@ a:hover { color: var(--gold); }
 button, summary { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 h1, h2, h3 { margin: 0; font: 400 1.08 var(--serif); }
+h1, h2 { font-family: 'Cormorant Garamond', var(--serif); font-weight: 600; }
 h1, h2, h3, p, a, button, summary, li { overflow-wrap: anywhere; }
 h2 { font-size: clamp(2rem, 5vw, 3.65rem); letter-spacing: normal; }
 h3 { font-size: clamp(1.35rem, 2.4vw, 1.85rem); }
