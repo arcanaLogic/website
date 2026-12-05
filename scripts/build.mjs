@@ -8,7 +8,7 @@ const languages = { es: 'Español', en: 'English', fr: 'Français', pt: 'Portugu
 const socialLocales = { es: 'es_ES', en: 'en_US', fr: 'fr_FR', pt: 'pt_BR', it: 'it_IT', de: 'de_DE' };
 const features = ['tarot', 'yes_no', 'horoscope', 'profile', 'history', 'library'];
 const sections = ['features', 'how', 'plans', 'faq'];
-const analyticsSetting = process.env.ARCANALOGIC_ANALYTICS ?? '0';
+const analyticsSetting = process.env.ARCANALOGIC_ANALYTICS ?? '1';
 if (analyticsSetting !== '0' && analyticsSetting !== '1') {
   throw new Error('ARCANALOGIC_ANALYTICS must be 0 (disabled) or 1 (enabled).');
 }

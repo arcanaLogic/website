@@ -34,8 +34,9 @@ inglés. Las llamadas a Google Play son enlaces de texto alojados en la
 página para evitar descargar los distintivos desde un tercero.
 
 El generador incorpora el banner y las preferencias de cookies en los
-seis idiomas. La compilación habitual deja GTM desactivado; la activación
-posterior se documenta en el directorio `marketing` del espacio de trabajo.
+seis idiomas. La compilación habitual habilita GTM para el dominio de
+producción después del consentimiento analítico. Para generar una copia
+con la carga desactivada, usa `ARCANALOGIC_ANALYTICS=0 node scripts/build.mjs`.
 Las rutas públicas de cookies siguen la configuración de Legal. En una
 vista previa conjunta en localhost, los enlaces a cookies apuntan a la
 copia local bajo `/legal/`.
