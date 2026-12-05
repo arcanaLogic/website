@@ -8,6 +8,11 @@ const languages = { es: 'Español', en: 'English', fr: 'Français', pt: 'Portugu
 const socialLocales = { es: 'es_ES', en: 'en_US', fr: 'fr_FR', pt: 'pt_BR', it: 'it_IT', de: 'de_DE' };
 const features = ['tarot', 'yes_no', 'horoscope', 'profile', 'history', 'library'];
 const sections = ['features', 'how', 'plans', 'faq'];
+const analyticsSetting = process.env.ARCANALOGIC_ANALYTICS ?? '0';
+if (analyticsSetting !== '0' && analyticsSetting !== '1') {
+  throw new Error('ARCANALOGIC_ANALYTICS must be 0 (disabled) or 1 (enabled).');
+}
+const analyticsEnabled = analyticsSetting === '1';
 const escape = (value) => value.replace(/[&<>"']/g, (char) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[char]);
@@ -189,7 +194,7 @@ function render(lang, path) {
   </footer>
 
   <aside id="cookie-banner" class="privacy-banner" aria-labelledby="cookie-title"
-      data-analytics-enabled="${process.env.ARCANALOGIC_ANALYTICS === '1'}" hidden>
+      data-analytics-enabled="${analyticsEnabled}" hidden>
     <div><h2 id="cookie-title">${c.title}</h2><p>${c.intro} ${policyLink}</p></div>
     <div class="cookie-actions">
       ${cookieButton('accept', c.accept)}
